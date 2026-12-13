@@ -8,7 +8,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "Ollama (local)",
       "options": {
-        "baseURL": "http://192.168.1.209:11434/v1"
+        "baseURL": "http://192.168.1.237:11434/v1"
       },
       "models": {
         "nemotron-3-nano": {
@@ -53,7 +53,7 @@
         "websearch": true,
         "question": true
       },
-      "permissions": {
+      "permission": {
         "bash": "allow",
         "write": "allow",
         "edit": "allow",
