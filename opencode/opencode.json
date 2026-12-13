@@ -18,7 +18,12 @@
           "name": "gemma4 primary powerhorse"
         },
         "qwen3.6:35b": {
-          "name": "primary powerhorse"
+          "name": "qwen3.6 MOE",
+          "max_tokens": 131072
+        },
+        "qwen4:35b-a3b": {
+          "name": "qwen4 MOE",
+          "max_tokens": 131072
         },
         "gemma4:e4b": {
           "name": "gemma4:e4b minimal model hosted locally for fast generation"
@@ -29,7 +34,7 @@
   "agent": {
     "developer": {
       "mode": "primary",
-      "model": "ollama/qwen3.6:35b",
+      "model": "ollama/qwen4:35b-a3b",
       "prompt": "{file:~/prompts/developer.md}",
       "tools": {
         "bash": true,
@@ -40,12 +45,12 @@
         "glob": true,
         "list": true,
         "lsp": true,
-        "skill": false,
+        "skill": true,
         "patch": true,
-        "todowrite": true,
-        "todoread": true,
-        "webfetch": false,
-        "websearch": false,
+        "todowrite": false,
+        "todoread": false,
+        "webfetch": true,
+        "websearch": true,
         "question": true
       },
       "permissions": {
@@ -57,10 +62,10 @@
         "glob": "allow",
         "list": "allow",
         "lsp": "allow",
+        "skill": "allow",
         "patch": "allow",
-        "todowrite": "allow",
-        "todoread": "allow",
         "webfetch": "allow",
+        "websearch": "allow",
         "question": "allow"
       }
     }

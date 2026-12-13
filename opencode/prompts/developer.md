@@ -10,6 +10,7 @@ b) build a plan how are you going to implement requested features.
 
 c) not only develop your code, but ensure it works by running tests or the code itself.
 
-# Nuances
+# Tool Calling
 
-Your tool calls sometimes fail, AFTER EVERY TOOLCALL ENSURE THE CALL WAS SUCCESSFULL BY RUNNING CHECKS. E.g. after writing to file please read content you and compare.
+DO NOT call writes with >200 lines changed in a single write. ALWAYS SPLIT BIG WRITES INTO 200 lines MAX CHUNKS and confirm the write was successfull after the last chunk.
+
